@@ -1,0 +1,9 @@
+{
+  "protocolHash": "3f94c090f50601f85eb3af128795bbb9afe15278f9f03637a5c07d8ce341b958",
+  "inputSha256": "6c8d2c1c2a559a612f4082b9dce012fb7ec75ecb040c82c68570f6b59e4e2d86",
+  "halfLife": 0,
+  "selectionPeriod": "validation",
+  "selectionEnd": "2025-12-31",
+  "attentionComparison": "Same half-life as sentiment-only",
+  "reason": "No candidate met minimum validation activity; predeclared fallback h=0, not evidence of an optimum."
+}

@@ -1,0 +1,3 @@
+31664 328bc5c8dc30e3e0c2c28215cad2cc1f http://data.gdeltproject.org/gdeltv2/20261115211500.export.CSV.zip
+48524 c9951c78d4a610e3ca1e2a1c01fe7128 http://data.gdeltproject.org/gdeltv2/20261115211500.mentions.CSV.zip
+2386468 e77aa3beebc6a366ea9031501abdc837 http://data.gdeltproject.org/gdeltv2/20261115211500.gkg.csv.zip

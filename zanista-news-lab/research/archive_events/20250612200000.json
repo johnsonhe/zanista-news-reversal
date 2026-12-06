@@ -1,0 +1,1 @@
+{"metadata": {"batch": "20250612200000", "url": "https://data.gdeltproject.org/gdeltv2/20250612200000.gkg.csv.zip", "status": "error", "retrieved_at": "2026-11-15T21:46:02.850917+00:00", "sampling": "Four fixed 15-minute batches on each negative price-shock date; not all intraday news", "error": "HTTP Error 404: Not Found"}, "articles": []}

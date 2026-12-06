@@ -1,0 +1,26 @@
+{
+  "constituents.csv": {
+    "url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+    "retrieved_at": "2026-11-15T21:10:49.991262+00:00",
+    "sha256": "5307d7ebfe868913b59c53463993b4ce4544a9bd031cf9d4fe4f093d743c4995",
+    "bytes": 53594
+  },
+  "lastupdate.txt": {
+    "url": "https://data.gdeltproject.org/gdeltv2/lastupdate.txt",
+    "retrieved_at": "2026-11-15T21:10:51.150427+00:00",
+    "sha256": "73e323b8b539a79931c30672fce106df65457176c26bcf22fbd16eee6b00faa1",
+    "bytes": 319
+  },
+  "sec_companies.json": {
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "retrieved_at": "2026-11-15T21:11:55.377201+00:00",
+    "sha256": "d5232e162521cf623dcf7c607355e930adce5a6a885b48c3ae06a0441ff27314",
+    "bytes": 521997
+  },
+  "20261115120000.gkg.csv.zip": {
+    "url": "https://data.gdeltproject.org/gdeltv2/20261115120000.gkg.csv.zip",
+    "retrieved_at": "2026-11-15T21:12:17.206554+00:00",
+    "sha256": "cdc99a3d0958270fea743273b00d00cff4f813ac5e7335fe12bdd66b48288122",
+    "bytes": 1589100
+  }
+}

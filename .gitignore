@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env*
+.pgpass
+*.pem
+*.key
+~$*
+ravenpack_research/data/*
+!ravenpack_research/data/Zanista_Reversal_Ready.ipynb
+ravenpack_research/output/
+ravenpack_research/*.zip
+zanista-news-lab/tmp/

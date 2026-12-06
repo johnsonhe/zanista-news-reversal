@@ -1,0 +1,28 @@
+{
+  "created_at_utc": "2026-11-15T21:18:23.801960+00:00",
+  "constituent_snapshot_rows": 503,
+  "companies_with_SEC_agreement": 500,
+  "securities_with_SEC_agreement": 503,
+  "excluded_constituent_rows": 0,
+  "alias_count": 1108,
+  "archives": [
+    "20261115120000.gkg.csv.zip"
+  ],
+  "gkg_records": 381,
+  "malformed_rows": 1,
+  "organization_match_status_counts": {
+    "unmatched": 803,
+    "matched": 12,
+    "ambiguous_name_review": 1
+  },
+  "unique_company_articles": 12,
+  "matched_tickers": [
+    "BA",
+    "MA",
+    "MSFT",
+    "NVDA"
+  ],
+  "scope": "S&P-derived public snapshot cross-checked against SEC; NOT historical index membership",
+  "performance_claim": "None. Matching output is not a trading backtest.",
+  "timing": "Local receipt, not source publication time. Historical data collected today cannot create historical trades."
+}

@@ -1,0 +1,17 @@
+{
+  "source": "RavenPack via WRDS; licensed input retained locally",
+  "inputSha256": "6c8d2c1c2a559a612f4082b9dce012fb7ec75ecb040c82c68570f6b59e4e2d86",
+  "protocolHash": "3f94c090f50601f85eb3af128795bbb9afe15278f9f03637a5c07d8ce341b958",
+  "archiveReleaseVersion": "Not supplied by export; file SHA256 identifies this exact input snapshot",
+  "priceFiles": {
+    "AAPL": "9253d4f75e0611a1d6d684b4a781c994807c49fefc4140d7425f46052bb28a94",
+    "MSFT": "a8045c2402441656dfbe47e0a551b294f85ff406441157165803e569a1734843",
+    "NVDA": "a4909f20da9188a01b9b7acd59e844c28d6a5393556e2e72ea7bfdc51488206e",
+    "AMD": "5a4b5624fa3a274e2ff59bae9587fd5a5df6c7e41827842b3c405fae863c3b34",
+    "TSLA": "a9953ed1a517ead65db6e88314a46999f68dfae4433d038bbbbe64ebbc40c47a",
+    "BA": "87b994f4f7c9544a1b30ea19c9e3ebdefaac6e76ec02c14488a42b2c3dbf1a51",
+    "SPY": "8445393ef86dfa5b18fa10a4452f12a0bdb3a4b74f6140ffdea04458d1b710fa"
+  },
+  "scope": "Six-company development panel; broader historical universe is a separate data requirement.",
+  "priceReturnMethod": "Yahoo adjusted open and close; proxy total returns, dividend adjustment implicit in adjustment factor"
+}

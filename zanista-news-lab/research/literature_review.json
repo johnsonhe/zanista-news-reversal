@@ -1,0 +1,78 @@
+[
+  {
+    "title": "All the News That's Fit to Reprint: Do Investors React to Stale Information?",
+    "authors": "Paul C. Tetlock",
+    "year": "2011",
+    "venue": "Review of Financial Studies 24(5), 1481-1512",
+    "version": "Numerical description checked against the October 2010 author manuscript for the 2011 paper.",
+    "question": "Do investors trade as if repeated news contains more new information than it really does?",
+    "data": "Dow Jones company news about US public firms, November 1996 to October 2008. The eligible word-similarity sample contains more than 850,000 firm-news days and 10,187 firms.",
+    "method": "The author compares the words in a story with the company's previous ten stories. More overlap means more stale information. He relates the initial stock-price reaction to market-adjusted returns during the next five trading sessions, using regressions and portfolio comparisons.",
+    "finding": "Prices initially react less to stale stories, yet those reactions reverse more afterward. Reversal is stronger when individual-investor trading is high. This supports temporary price pressure as one explanation; it does not mean every negative story will rebound profitably.",
+    "plainMeaning": "A repeated report can attract trading even when it adds little information. If that trading pushes the price too far, part of the move may unwind. A genuinely new deterioration in the business can behave differently.",
+    "projectConnection": "Our RavenPack freshness filter and its off-switch diagnostic separate two starting cases. They do not reproduce the paper's text-overlap measure: days since a similar event and repeated wording are different measurements. Our primary strategy also requires a large prior price decline, uses a 9am receipt cutoff and enters at an observable opening price.",
+    "limitation": "This older US sample and its statistical relationships do not establish an after-cost edge in our six-company panel. Our freshness-off result changes both the eligible news and the resulting trades; it is not a controlled replication of Tetlock's textual-staleness test.",
+    "sources": [
+      {
+        "label": "Published paper",
+        "url": "https://doi.org/10.1093/rfs/hhq141"
+      },
+      {
+        "label": "Reviewed author manuscript, October 2010",
+        "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/3099/Tetlock%20Fit%20to%20Reprint%2010%2010.pdf"
+      }
+    ]
+  },
+  {
+    "title": "In Search of Attention",
+    "authors": "Zhi Da, Joseph Engelberg and Pengjie Gao",
+    "year": "2011",
+    "venue": "Journal of Finance 66(5), 1461-1499",
+    "version": "Foundational attention paper; its search-based measure and longer horizons differ from our daily news counts.",
+    "question": "Can we measure how much investors notice a company separately from whether its news is good or bad?",
+    "data": "January 2004 to June 2008; 3,606 stocks ever included in the Russell 3000 during the period. Google ticker searches measure attention, with retail-order data used to examine whose attention is captured.",
+    "method": "Abnormal attention is the current week's log search volume minus the log median over the preceding eight weeks. The authors examine subsequent stock returns. Including stocks that entered and left the index avoids simply using today's surviving members.",
+    "finding": "Higher search activity predicts price increases over roughly two weeks and longer-horizon reversal. Reversal evidence is stronger among smaller stocks. Search attention is distinct from news sentiment and conventional attention proxies; the results do not directly validate a daily news-reversal rule.",
+    "plainMeaning": "Attention tells us how many people may be looking; sentiment tells us the direction of the information. More attention can attract buying pressure that later fades. It can also help investors absorb real information, so the direction should be tested rather than assumed.",
+    "projectConnection": "We count unique company-relevant articles, including unscored follow-ups, and compare the count with the preceding 60 trading days. The sentiment-only and attention-weighted models use the same half-life, entry time and costs. That makes the added attention rule easier to assess, although changing weights also changes risk exposure.",
+    "limitation": "Article supply is a proxy for attention, not a direct observation of investor searches or reading. Our three holdout episodes cannot distinguish a persistent information effect from chance. The six current stocks also differ from the paper's broader historical universe.",
+    "sources": [
+      {
+        "label": "Published paper",
+        "url": "https://doi.org/10.1111/j.1540-6261.2011.01679.x"
+      },
+      {
+        "label": "Author-hosted paper",
+        "url": "https://academicweb.nd.edu/~zda/Google.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Can ChatGPT Forecast Stock Price Movements? Return Predictability and Large Language Models",
+    "authors": "Alejandro Lopez-Lira and Yuehua Tang",
+    "year": "2025 reviewed version",
+    "venue": "arXiv v6; later Journal of Financial Economics version listed by the author",
+    "version": "Exact statistics below refer to arXiv v6 (2025). A newer May 2026 SSRN revision exists; its precise tables were not verified here.",
+    "question": "Can an LLM interpret headlines well enough to predict returns that remain available after a feasible entry?",
+    "data": "The reviewed version has 159,137 firm-headline-date observations for 4,123 companies, October 2021 to May 2024, combining news, RavenPack, CRSP and TAQ data.",
+    "method": "A fixed GPT-4 snapshot labels headline implications. The authors separate the immediate reaction from subsequent drift and test whether the later return survives trading costs.",
+    "finding": "The approximately 90% portfolio-day hit rate concerns a non-tradable initial reaction. For subsequent overnight drift, the hit rate is about 58%; before-cost Sharpe is 2.97. At ten basis points round-trip, Sharpe falls to 1.29; twenty basis points makes that strategy unprofitable. The main result concerns directional continuation, especially after negative news, rather than a universal reversal rule.",
+    "plainMeaning": "Understanding a headline is not enough. The trade must begin after the information is received, and the remaining price move must cover execution costs. Negative news can lead to continued decline, which is a direct challenge to automatically buying every sell-off.",
+    "projectConnection": "An LLM is a possible later comparison for separating lasting business damage from temporary selling pressure. It has not been implemented in our current trading signals. Any test should use public or expressly permitted text, the same events and entry prices as the RavenPack baseline, and a frozen model/prompt. Licensed RavenPack text must not be sent to an unauthorized service.",
+    "limitation": "Our project does not replicate this paper's universe, model or trading design. Its published Sharpe figures are not benchmarks that our small reversal study should be expected to match. Version dates and execution assumptions must remain attached to any quoted result.",
+    "sources": [
+      {
+        "label": "Reviewed fixed arXiv v6",
+        "url": "https://arxiv.org/abs/2304.07619v6"
+      },
+      {
+        "label": "SSRN revision metadata",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4412788"
+      },
+      {
+        "label": "Author publication page",
+        "url": "https://sites.google.com/site/yuehuatang"
+      }
+    ]
+  }
+]

@@ -1,0 +1,114 @@
+{
+  "strategy": {
+    "total_return": 1.7128748286093773,
+    "cagr": 0.05126028105147684,
+    "sharpe": 0.3063686683508877,
+    "volatility": 0.1407158848797118,
+    "max_drawdown": -0.383655677234914,
+    "ending_10000": 27128.748286093774
+  },
+  "benchmark": {
+    "total_return": 6.9258447889739845,
+    "cagr": 0.10925831709223788,
+    "sharpe": 0.545442951209537,
+    "volatility": 0.1938780146771093,
+    "max_drawdown": -0.5518943382845731,
+    "ending_10000": 79258.44788973985
+  },
+  "context": {
+    "start": "2006-01-03",
+    "end": "2025-12-31",
+    "days": 5031,
+    "round_trips": 97,
+    "mean_sessions_held": 10.515463917525773,
+    "invested_fraction": 0.20274299344066785,
+    "trade_win_rate": 0.7010309278350515,
+    "per_side_bps": 5,
+    "lookback": 20,
+    "entry_z": -2,
+    "exit_z": 0,
+    "execution": "next session close",
+    "news_tested": false
+  },
+  "later_period": {
+    "strategy": {
+      "total_return": 0.5939578611607275,
+      "cagr": 0.09813745172899058,
+      "sharpe": 0.592091089294215,
+      "volatility": 0.1135914715430855,
+      "max_drawdown": -0.09229479142586461,
+      "ending_10000": 15939.578611607274
+    },
+    "benchmark": {
+      "total_return": 0.9529029151897754,
+      "cagr": 0.1438465030296734,
+      "sharpe": 0.6793631043043747,
+      "volatility": 0.17116530008938108,
+      "max_drawdown": -0.2449638204750697,
+      "ending_10000": 19529.029151897754
+    }
+  },
+  "cost_sensitivity": [
+    {
+      "roundtrip_bps": 0,
+      "total_return": 1.9892817856147555,
+      "cagr": 0.056381726479965755,
+      "sharpe": 0.3409574899888816,
+      "volatility": 0.14068304755632363,
+      "max_drawdown": -0.3818034041396554,
+      "ending_10000": 29892.817856147554
+    },
+    {
+      "roundtrip_bps": 5,
+      "total_return": 1.8477439649410683,
+      "cagr": 0.05381821272887244,
+      "sharpe": 0.3236658340253009,
+      "volatility": 0.14069739381167562,
+      "max_drawdown": -0.3827301196672871,
+      "ending_10000": 28477.439649410684
+    },
+    {
+      "roundtrip_bps": 10,
+      "total_return": 1.7128748286093773,
+      "cagr": 0.05126028105147684,
+      "sharpe": 0.3063686683508877,
+      "volatility": 0.1407158848797118,
+      "max_drawdown": -0.383655677234914,
+      "ending_10000": 27128.748286093774
+    },
+    {
+      "roundtrip_bps": 20,
+      "total_return": 1.461906594947306,
+      "cagr": 0.04616112088241997,
+      "sharpe": 0.27176394282717914,
+      "volatility": 0.14076529455410658,
+      "max_drawdown": -0.3861290375845926,
+      "ending_10000": 24619.06594947306
+    }
+  ],
+  "checks": [
+    "No missing input prices or risk-free returns",
+    "Unique ascending dates",
+    "Every entry follows its signal date",
+    "Positions affect returns only after execution",
+    "Independent vectorized P&L reconciliation",
+    "Prefix-invariance test excludes terminal forced sale",
+    "Never-invested synthetic case earns cash return",
+    "Entries and exits reconcile to completed trades"
+  ],
+  "provenance": {
+    "downloaded": "2026-10-30",
+    "prices": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+    "risk_free": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+    "risk_free_header": [
+      "This file was created by using the 202609 CRSP database.",
+      "The Tbill return is the simple daily rate that, over the number of trading days",
+      "compounds to 1-month TBill rate. The 1-month TBill rate data until 202405 are from Ibbotson Associates. Starting from 202406, the 1-month TBill rate is from ICE BofA US 1-Month Treasury Bill Index.",
+      ""
+    ],
+    "sha256": {
+      "spy_yahoo.json": "ee40673c0914d87f909d33f320d24e0b8aa7d6bc7d0034509dcc87739159f95d",
+      "ff_daily.zip": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89"
+    }
+  }
+}
